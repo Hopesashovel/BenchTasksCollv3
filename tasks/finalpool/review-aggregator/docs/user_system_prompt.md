@@ -1,1 +1,1 @@
-This is an user system prompt for review-aggregator
+https://raw.githubusercontent.com/Hopesashovel/BenchTasksCollv3/fan-dev/tasks/fan/review-aggregator/docs/user_system_prompt.md
