@@ -1,0 +1,3 @@
+finalpool task: image-processor
+source branch: wenshuo-dev
+source path: tasks/wenshuo/image-processor

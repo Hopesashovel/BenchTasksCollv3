@@ -1,0 +1,3 @@
+finalpool task: customer-feedback-processor
+source branch: jl_dev
+source path: tasks/jl/customer-feedback-processor

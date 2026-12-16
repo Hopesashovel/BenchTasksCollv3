@@ -1,0 +1,3 @@
+finalpool task: invoice-generator
+source branch: yuzhen-dev
+source path: tasks/yuzhen/invoice-generator
