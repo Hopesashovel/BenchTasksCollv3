@@ -1,0 +1,3 @@
+finalpool task: calendar-sync
+source branch: junteng_dev
+source path: tasks/junteng/calendar-sync
