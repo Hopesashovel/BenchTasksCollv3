@@ -1,0 +1,3 @@
+finalpool task: sentiment-analyzer
+source branch: lv
+source path: tasks/lv/sentiment-analyzer

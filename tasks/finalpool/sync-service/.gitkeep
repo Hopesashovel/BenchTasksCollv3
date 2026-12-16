@@ -1,0 +1,3 @@
+finalpool task: sync-service
+source branch: yuxuan-dev
+source path: tasks/yuxuan/sync-service
