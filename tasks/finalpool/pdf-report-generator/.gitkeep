@@ -1,0 +1,3 @@
+finalpool task: pdf-report-generator
+source branch: jl_dev
+source path: tasks/jl/pdf-report-generator

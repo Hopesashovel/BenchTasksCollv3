@@ -1,0 +1,3 @@
+finalpool task: log-analyzer
+source branch: ruige
+source path: tasks/ruige/log-analyzer

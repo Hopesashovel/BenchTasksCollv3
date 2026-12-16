@@ -1,0 +1,3 @@
+finalpool task: loyalty-program
+source branch: fan-dev
+source path: tasks/fan/loyalty-program

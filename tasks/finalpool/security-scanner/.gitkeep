@@ -1,0 +1,3 @@
+finalpool task: security-scanner
+source branch: xiaochen_dev
+source path: tasks/xiaochen/security-scanner
